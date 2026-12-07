@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>IndiaGames.online - Game Source Code, Engine Support &amp; Guides | Deepak IT &amp; Web Services</title>
-  <meta name="description" content="Game source code resources, technical explanations, and developer support for Android Java, Flutter, Unity, Buildbox, and Cocos by Deepak IT & Web Services.">
+  <meta name="description" content="Game source code resources, technical explanations, and developer support for Android Java, Flutter, Unity, Buildbox, and Cocos by Deepak IT &amp; Web Services.">
+  <link rel="canonical" href="https://indiagames.online/">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -36,6 +37,43 @@
       color: #fff;
       padding: 18px 20px;
       text-align: center;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 14px;
+      max-width: 960px;
+      margin: 0 auto 10px;
+      text-align: left;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 220px;
+      height: 76px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      background: #fff;
+      border: 2px solid #fffdf7;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+      overflow: hidden;
+    }
+
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .header-titles {
+      flex: 1;
     }
 
     header h1 {
@@ -125,6 +163,14 @@
 
     .store-buttons {
       margin: 16px 0 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .store-buttons .button {
+      margin: 0;
     }
 
     .stack-grid {
@@ -218,6 +264,13 @@
     footer a:hover {
       text-decoration: underline;
     }
+
+    @media (max-width: 600px) {
+      .header-top {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
   </style>
 </head>
 <body>
@@ -228,8 +281,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 <header>
-  <h1>IndiaGames.online — Game Code &amp; Engine Hub</h1>
-  <p>Game Source Code, Explanations &amp; Support by Deepak IT &amp; Web Services</p>
+  <div class="header-top">
+    <a href="index.html" class="brand-logo" aria-label="IndiaGames.online Home">
+      <img src="logo.png" alt="Deepak IT &amp; Web Services Logo">
+    </a>
+    <div class="header-titles">
+      <h1>IndiaGames.online — Game Code &amp; Engine Hub</h1>
+      <p>Game Source Code, Explanations &amp; Support by Deepak IT &amp; Web Services</p>
+    </div>
+  </div>
   <nav aria-label="Primary Navigation">
     <a href="index.html">Home</a>
     <a href="#engines">Engine Support</a>
@@ -250,11 +310,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="store-buttons">
     <a href="contact.html" class="button">Contact Us for Support</a>
-    <a href="https://play.google.com/store/apps/dev?id=8238310094150870674" target="_blank" rel="noopener" class="button button-secondary">Google Play Developer Page</a>
-<a href="https://www.amazon.com/s?k=Deepak+IT+%26+Web+Services&i=mobile-apps" target="_blank">
-        <img src="ama.png" alt="Amazon Appstore" style="height:60px;">
-      </a>
-
+    <a href="https://play.google.com/store/apps/dev?id=8238310094150870674" target="_blank" rel="noopener noreferrer" class="button button-secondary">Google Play Developer Page</a>
+    <a href="https://www.amazon.com/s?k=Deepak+IT+%26+Web+Services&amp;i=mobile-apps" target="_blank" rel="noopener noreferrer">
+      <img src="ama.png" alt="Amazon Appstore" style="height:60px;">
+    </a>
     <a href="ms-windows-store://publisher/?name=DeepakT" class="button button-secondary">Microsoft Store Publisher</a>
   </div>
 
